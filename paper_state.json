@@ -1,0 +1,26 @@
+{
+  "Technical": {
+    "cash": 1000.0,
+    "positions": {},
+    "trades": [],
+    "last": {
+      "BTC": 1796212800,
+      "ETH": 1796212800,
+      "SOL": 1796212800
+    },
+    "peak": 1000.0,
+    "drawdown": 0.0
+  },
+  "Adaptive": {
+    "cash": 1000.0,
+    "positions": {},
+    "trades": [],
+    "last": {
+      "BTC": 1796212800,
+      "ETH": 1796212800,
+      "SOL": 1796212800
+    },
+    "peak": 1000.0,
+    "drawdown": 0.0
+  }
+}
