@@ -62,7 +62,7 @@ def discover():
             continue
 
         try:
-            s = stats[pair]
+            s = stats[pair].get("stats_24hour", stats[pair])
             turnover = (
                 float(s["volume"]) *
                 float(s["last"])
